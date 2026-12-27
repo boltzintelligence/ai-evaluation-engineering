@@ -4,9 +4,8 @@ A working portfolio of AI evaluation engineering: benchmark design,
 hidden tests, grading standards, trajectory review, and regression
 detection for LLM-generated code and agents.
 
-Built by Boltz Automation as public proof of work. Every project here is
-original, self-authored, and runnable. The methods come from real
-evaluation practice; the material is new.
+Built by Boltz Automation as public proof of work. Every project here
+runs end to end.
 
 ## Projects
 
