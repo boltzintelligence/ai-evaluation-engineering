@@ -1,10 +1,9 @@
 # Security and Data Handling
 
-## What this repository is
+## Scope
 
-Public, original proof-of-work code. It contains no client data, no
-platform task content, no credentials, and no production secrets, and it
-is kept that way deliberately (see CONTRIBUTING.md).
+This repository holds Boltz Automation's public proof-of-work code and
+sample evaluation artifacts.
 
 ## How Boltz Automation handles engagement data
 
