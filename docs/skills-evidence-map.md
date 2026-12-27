@@ -1,14 +1,11 @@
 # Skills to Evidence Map
 
-How real evaluation experience becomes public proof without exposing any
-platform or client material. The left column is the skill, demonstrated in
-private contract work. The right column is the original public artifact in
-this repository (or on its roadmap) that proves the same skill with new,
-self-authored material.
+Each skill from professional AI evaluation work, and the artifact in this
+repository that demonstrates it.
 
-| Skill from real evaluation work | Public artifact in this repo |
+| Skill | Artifact in this repo |
 | --- | --- |
-| Authoring benchmark tasks on real code with pinned scope and a proven defect or gap | `tasks/sample_tasks.jsonl`: original tasks, each with a reference solution and hidden tests |
+| Authoring benchmark tasks on real code with pinned scope and a proven defect or gap | `tasks/sample_tasks.jsonl`: tasks with reference solutions and hidden tests |
 | Writing hidden tests that catch what visible examples miss | Every task ships tests beyond its stated examples; the demo's flawed candidate passes the obvious cases and fails the hidden ones |
 | Grading with a standard frozen before any model output exists | Reports are generated from test outcomes only; scoring rules live in code, not in per-run judgment |
 | Screening candidate tasks and rejecting the ungradable ones | Task validation in `tasks.py` (a task with no hidden tests or a reference that does not define its entry point is rejected at load) |
@@ -21,7 +18,3 @@ self-authored material.
 | Differential and exhaustive testing against a trusted baseline | `projects/differential-tester/`: two implementations, thousands of generated inputs, every disagreement reported with its reproducer |
 | Retrieval evaluation with failure analysis, not just averages | `projects/rag-eval-mini/`: recall metrics plus a written analysis that names the failure class and the fix |
 | Rubric design and judge calibration | `judge.py`: an LLM-as-judge interface with the rule that judge scores never override test results, and calibration must be reported |
-
-Nothing in this repository contains platform task content, client project
-names, model aliases, rubrics from contract work, or trajectories. Every
-task, solution, and flawed variant here was written for this repository.
