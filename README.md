@@ -15,6 +15,7 @@ runs end to end.
 | [Trajectory Claim Checker](projects/trajectory-claim-checker/) | Verifying the numbers in an agent's final message against the run's ground truth |
 | [Differential Tester](projects/differential-tester/) | Separating two implementations with generated inputs instead of opinions |
 | [RAG Eval Mini](projects/rag-eval-mini/) | Measuring retrieval against known answers, with a written failure analysis |
+| [Evaluation Statistics and Synthetic Tasks](projects/eval-statistics/) | Bootstrap confidence intervals, paired model comparison, benchmark sample-size planning, and synthetic task generation validated against planted mutants |
 | [Repository Benchmark Pack](projects/repo-benchmark-pack/) | SWE-bench-style tasks over a real codebase: issues, gold fixes, FAIL_TO_PASS and PASS_TO_PASS grading, and a failure analysis |
 
 See `docs/skills-evidence-map.md` for how each project maps to a skill
