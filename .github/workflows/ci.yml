@@ -33,6 +33,10 @@ jobs:
         run: python projects/rag-eval-mini/rag_eval.py
       - name: Repository benchmark pack
         run: python projects/repo-benchmark-pack/run_pack.py
+      - name: Evaluation statistics tests and worked example
+        run: |
+          python -m pytest projects/eval-statistics/tests -q
+          python projects/eval-statistics/examples/worked_example.py
       - name: Upload demo report
         uses: actions/upload-artifact@v4
         with:
